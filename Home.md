@@ -16,3 +16,4 @@ Here is my text
 | Concept | Use is to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "how to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
