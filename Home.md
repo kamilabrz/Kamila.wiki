@@ -17,3 +17,4 @@ Here is my text
 | Task | Use it to provide instructional information, answering the question "how to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+[e-mail link](mailto:kamila.brzezowska@gmail.com)
