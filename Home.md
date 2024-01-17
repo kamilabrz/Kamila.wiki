@@ -10,7 +10,7 @@ Here is my text
 > text for a quote 
 
 ## Heading 2
-Here I will add text
+Here is my text
 
 * text here
 * another text here
