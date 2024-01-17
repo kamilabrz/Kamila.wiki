@@ -1,15 +1,33 @@
 # Welcome to the Kamila wiki!
 
+# Table of contents:
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
+
 # Heading 1
 Here is my text
 
-## Heading 2
+> text for a quote 
 
+## **Heading 2**
+Here I will add text
 
-### Heading 3
+* text here
+* another text here
+  1. text here
+  1. text here
 
+### _Heading 3_
+Here I will add text
 
 #### Heading 4
+Here I will add text
+
+
+***
+
+---
+
 
 | Information Type | Description |
  --- | --- |
@@ -18,3 +36,4 @@ Here is my text
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 [e-mail link](mailto:kamila.brzezowska@gmail.com)
+
